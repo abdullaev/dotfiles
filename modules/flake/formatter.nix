@@ -13,10 +13,7 @@
           enable = true;
           severity = "warning";
         };
-        shfmt = {
-          enable = true;
-          useEditorConfig = true;
-        };
+        shfmt.enable = true;
         stylua.enable = true;
         taplo.enable = true;
         yamlfmt.enable = true;
