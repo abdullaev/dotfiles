@@ -7,7 +7,6 @@
       projectRootFile = "flake.nix";
 
       programs = {
-        actionlint.enable = true;
         jsonfmt.enable = true;
         nixfmt.enable = true;
         shellcheck = {
